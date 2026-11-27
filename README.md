@@ -3,7 +3,7 @@
 <p align="center">
   <!-- <a href="https://emir1hub.github.io/">Portfolio</a> -->
 <!--   <a href="emir230301@gmail.com">Email</a> -->
-   <a href="https://t.me/emirSule">Telegram</a>
+   <a href="https://t.me/codyflow">Telegram</a>
 <!--  <a href="https://www.instagram.com/luckyonekid">Instagram</a> -->
 </p>
 
